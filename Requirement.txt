@@ -1,0 +1,8 @@
+langchain
+chromadb
+sentence-transformers
+huggingface-hub
+transformers
+accelerate
+torch
+ollama
